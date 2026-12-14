@@ -1,4 +1,4 @@
-# Data Structures and Algorithms Assignment
+# Data Structures and Aplications Assignment
 
 ## Student Details
 - Name: Tasmiya Khuddubai
